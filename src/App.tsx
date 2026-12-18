@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import FlipDemo from './components/FlipDemo'
@@ -34,6 +35,7 @@ export default function App() {
       </main>
       <Footer />
       <PreOrderModal open={modal.open} student={modal.student} onClose={() => setModal((m) => ({ ...m, open: false }))} />
+      <Analytics />
     </>
   )
 }
