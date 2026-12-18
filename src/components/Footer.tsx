@@ -3,8 +3,7 @@ import Logo from './Logo'
 import { brand, nav } from '../data/content'
 
 const socials: [string, string][] = [
-  ['Facebook', 'https://www.facebook.com/'], // replace with your page
-  ['TikTok', 'https://www.tiktok.com/'], // replace with your account
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61597491271665'], // replace with your page // replace with your account
 ]
 
 export default function Footer() {
