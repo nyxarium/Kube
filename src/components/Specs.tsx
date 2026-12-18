@@ -14,7 +14,7 @@ export default function Specs() {
             </div>
           ))}
         </dl>
-        <ImageSlot src="/images/kube-blueprint.svg" alt="Technical blueprint of Kube" note="Technical blueprint, SVG or PNG." className="aspect-[4/3] w-full object-contain" />
+        <ImageSlot src="/images/kube-blueprint.png" alt="Technical blueprint of Kube" note="Technical blueprint, SVG or PNG." className="aspect-[4/3] w-full object-contain" />
       </div>
       <h3 className="mb-4 mt-16 font-mono text-xs uppercase tracking-widest text-muted">Cube faces</h3>
       <ul className="grid grid-cols-2 gap-4 md:grid-cols-3">
